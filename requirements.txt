@@ -1,0 +1,35 @@
+# requirements.txt
+# Fuzzy Logic Washing Machine Controller
+# Vishwakarma University | FSAPR Project 2026
+#
+# Install ALL dependencies with one command:
+#   pip install -r requirements.txt
+#
+# Then run the web app with:
+#   streamlit run src/app.py
+
+# Web app frontend (browser-based interactive UI)
+streamlit>=1.30.0
+
+# Core numerical computation
+numpy>=1.22.0
+
+# Fuzzy logic inference engine
+# Provides: ctrl.Antecedent, ctrl.Consequent, ctrl.Rule,
+#           ctrl.ControlSystem, ctrl.ControlSystemSimulation
+#           fuzz.trimf, fuzz.trapmf, fuzz.interp_membership
+scikit-fuzzy>=0.4.2
+
+# Plotting: membership functions, 3D surface, heatmap, inference diagrams
+matplotlib>=3.5.0
+
+# Mathematics (required by scikit-fuzzy internally)
+scipy>=1.8.0
+
+# Graph library (required by scikit-fuzzy for rule dependency graphs)
+networkx>=2.7.0
+
+# NOTE: tkinter is part of Python's standard library.
+# If it is missing (Linux minimal installs), run:
+#   sudo apt-get install python3-tk     (Ubuntu/Debian)
+#   sudo dnf install python3-tkinter    (Fedora)
